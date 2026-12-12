@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto y consultas | SCAPERS</title>
+    <meta
+      name="description"
+      content="Contacta con SCAPERS para resolver dudas sobre piezas firmadas, catálogo y autenticación."
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="bg-slate-950 text-slate-100 antialiased">
+    <header class="border-b border-slate-800 bg-slate-900">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
+        <a href="/" class="text-xl font-bold tracking-wide text-amber-400">SCAPERS</a>
+        <nav aria-label="Navegación principal" class="flex flex-wrap gap-6 text-sm">
+          <a href="/" class="hover:text-amber-400">Inicio</a>
+          <a href="/catalogo/camisetas-firmadas.html" class="hover:text-amber-400">Camisetas firmadas</a>
+          <a href="/catalogo/discos-autografiados.html" class="hover:text-amber-400">Discos autografiados</a>
+          <a href="/blog/como-autenticar-firmas.html" class="hover:text-amber-400">Blog</a>
+          <a href="/contacto.html" class="text-amber-400">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 py-12">
+      <section class="max-w-xl space-y-6">
+        <div class="space-y-2">
+          <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+            Contacto
+          </h1>
+          <p class="text-slate-300">
+            Escríbenos para consultar disponibilidad, detalles del catálogo o guías de autenticación.
+          </p>
+        </div>
+
+        <form class="space-y-4 rounded-xl border border-slate-800 bg-slate-900/60 p-6">
+          <div>
+            <label for="nombre" class="mb-1 block text-sm font-medium">Nombre</label>
+            <input
+              id="nombre"
+              name="nombre"
+              type="text"
+              required
+              class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100"
+            />
+          </div>
+          <div>
+            <label for="email" class="mb-1 block text-sm font-medium">Correo electrónico</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              required
+              class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100"
+            />
+          </div>
+          <div>
+            <label for="mensaje" class="mb-1 block text-sm font-medium">Mensaje</label>
+            <textarea
+              id="mensaje"
+              name="mensaje"
+              rows="4"
+              required
+              class="w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100"
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="rounded-lg bg-amber-400 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-amber-300"
+          >
+            Enviar consulta
+          </button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="mt-16 border-t border-slate-800 bg-slate-900">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-6 text-sm text-slate-400">
+        <p>SCAPERS · Grupo 06 · SEO Fase 2</p>
+        <nav aria-label="Enlaces legales" class="flex flex-wrap gap-4">
+          <a href="/legal/aviso-legal.html" class="hover:text-slate-200">Aviso legal</a>
+          <a href="/legal/politica-privacidad.html" class="hover:text-slate-200">Política de privacidad</a>
+          <a href="/legal/politica-cookies.html" class="hover:text-slate-200">Política de cookies</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
