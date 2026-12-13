@@ -3,40 +3,115 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SCAPERS | Coleccionismo autenticado de camisetas y discos firmados</title>
+    <title>SCAPERS | Camisetas firmadas y piezas de colección</title>
     <meta
       name="description"
-      content="Catálogo de camisetas firmadas, discos autografiados y guías de autenticación en SCAPERS."
+      content="Proyecto SEO de SCAPERS creado por estudiantes de 1.º de DAM: historia de piezas firmadas, catálogo de colección y guías de autenticación."
     />
-    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body class="bg-slate-950 text-slate-100 antialiased">
-    <header class="border-b border-slate-800 bg-slate-900">
-      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        <a href="/" class="text-xl font-bold tracking-wide text-amber-400">SCAPERS</a>
-        <nav aria-label="Navegación principal" class="flex flex-wrap gap-6 text-sm">
-          <a href="/" class="hover:text-amber-400">Inicio</a>
-          <a href="/catalogo/camisetas-firmadas.html" class="hover:text-amber-400">Camisetas firmadas</a>
-          <a href="/catalogo/discos-autografiados.html" class="hover:text-amber-400">Discos autografiados</a>
-          <a href="/blog/como-autenticar-firmas.html" class="hover:text-amber-400">Blog</a>
+    <header class="border-b border-slate-800 bg-slate-900/80">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4">
+        <a href="/" class="text-lg font-bold tracking-wider text-amber-400">SCAPERS</a>
+        <nav aria-label="Navegación principal" class="flex flex-wrap gap-5 text-sm text-slate-300">
+          <a href="/" class="font-medium text-white">Inicio</a>
+          <a href="/catalogo/camisetas-firmadas.html" class="hover:text-white">Camisetas firmadas</a>
+          <a href="/catalogo/discos-autografiados.html" class="hover:text-white">Discos autografiados</a>
+          <a href="/blog/como-autenticar-firmas.html" class="hover:text-white">Blog</a>
+          <a href="/contacto.html" class="hover:text-white">Contacto</a>
         </nav>
       </div>
     </header>
 
-    <main class="mx-auto max-w-6xl px-4 py-12">
-      <section class="space-y-4">
-        <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
-          Piezas firmadas y de colección en SCAPERS
-        </h1>
-        <p class="max-w-2xl text-slate-300">
-          Descubre nuestra selección de artículos firmados, guías para verificar autenticidad y catálogo especializado.
-        </p>
+    <main class="mx-auto max-w-6xl space-y-12 px-4 py-12">
+      <!-- Bloque principal: Camiseta firmada y su historia -->
+      <section class="grid items-center gap-8 rounded-2xl border border-slate-800 bg-slate-900 p-6 md:grid-cols-2 md:p-10">
+        <div class="overflow-hidden rounded-xl border border-slate-800 bg-slate-950">
+          <img
+            src="/img/camiseta-firmada-inicio.jpg"
+            alt="Camiseta firmada destacada de colección en SCAPERS"
+            class="h-80 w-full object-cover"
+          />
+        </div>
+
+        <div class="space-y-4">
+          <span class="inline-block rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold text-amber-300">
+            Pieza destacada · Su historia
+          </span>
+          <h1 class="text-3xl font-bold leading-tight text-white md:text-4xl">
+            Camiseta firmada: historia detrás de cada trazo
+          </h1>
+          <p class="text-slate-300 leading-relaxed">
+            Cada camiseta firmada guarda un momento único: una etapa deportiva, una tarde especial de afición o un recuerdo difícil de repetir. En esta pieza destacada nos fijamos en cómo se conserva el tejido, la nitidez de la firma y el contexto que le da valor más allá de lo estético.
+          </p>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Para nosotros, una firma en una camiseta no es solo un autógrafo: es la huella de una historia que merece cuidarse bien, revisarse con calma y compartirse con orden.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a
+              href="/catalogo/camisetas-firmadas.html"
+              class="rounded-lg bg-amber-400 px-4 py-2.5 text-sm font-semibold text-slate-950 hover:bg-amber-300"
+            >
+              Ver camisetas firmadas
+            </a>
+            <a
+              href="/blog/como-autenticar-firmas.html"
+              class="rounded-lg border border-slate-700 px-4 py-2.5 text-sm font-semibold text-slate-100 hover:bg-slate-800"
+            >
+              Cómo autenticar firmas
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bloque inferior: De qué trata la web y nuestra historia -->
+      <section class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 md:p-10 space-y-6">
+        <div class="space-y-3 max-w-4xl">
+          <span class="inline-block rounded-full bg-slate-800 px-3 py-1 text-xs font-semibold text-amber-300">
+            Sobre SCAPERS y nuestro proyecto
+          </span>
+          <h2 class="text-2xl font-bold text-white md:text-3xl">
+            De qué trata esta web y quiénes estamos detrás
+          </h2>
+          <p class="text-slate-300 leading-relaxed">
+            <strong class="text-white">SCAPERS</strong> es una web dedicada al mundo de las piezas firmadas y de colección, donde reunimos información sobre camisetas firmadas, discos autografiados y consejos prácticos para revisar la autenticidad y el estado de cada artículo.
+          </p>
+          <p class="text-slate-300 leading-relaxed">
+            Nuestra historia empieza en clase: somos un grupo de estudiantes de <strong class="text-white">1.º de Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM)</strong> y hemos creado esta página como proyecto para la asignatura de <strong class="text-white">SEO</strong>. Entre pruebas, estructura web, organización de contenidos y optimización, quisimos darle forma a un tema que nos resultara atractivo y nos permitiera aplicar lo que vamos aprendiendo paso a paso.
+          </p>
+        </div>
+
+        <div class="grid gap-4 pt-2 sm:grid-cols-3">
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-amber-400">Quiénes somos</p>
+            <p class="mt-1 text-sm text-slate-300">
+              Estudiantes de 1.º de DAM construyendo un proyecto web real desde cero.
+            </p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-amber-400">Objetivo SEO</p>
+            <p class="mt-1 text-sm text-slate-300">
+              Trabajar estructura, rutas, textos claros y contenidos útiles para buscadores.
+            </p>
+          </div>
+          <div class="rounded-xl border border-slate-800 bg-slate-950/70 p-4">
+            <p class="text-xs font-semibold uppercase tracking-wide text-amber-400">Temática</p>
+            <p class="mt-1 text-sm text-slate-300">
+              Camisetas firmadas, discos autografiados y guías para fijarse en los detalles.
+            </p>
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="mt-16 border-t border-slate-800 bg-slate-900">
-      <div class="mx-auto max-w-6xl px-4 py-6 text-sm text-slate-400">
-        <p>SCAPERS · Grupo 06 · SEO Fase 2</p>
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-6 text-sm text-slate-400">
+        <p>SCAPERS · Grupo 06 · 1.º DAM · Proyecto SEO</p>
+        <nav aria-label="Enlaces legales" class="flex flex-wrap gap-4">
+          <a href="/legal/aviso-legal.html" class="hover:text-slate-200">Aviso legal</a>
+          <a href="/legal/politica-privacidad.html" class="hover:text-slate-200">Política de privacidad</a>
+          <a href="/legal/politica-cookies.html" class="hover:text-slate-200">Política de cookies</a>
+        </nav>
       </div>
     </footer>
 

@@ -1,51 +1,693 @@
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Discos autografiados y vinilos firmados | SCAPERS</title>
-    <meta
-      name="description"
-      content="Descubre discos autografiados y ediciones firmadas en SCAPERS para amantes de la música y el coleccionismo."
-    />
-    <link rel="stylesheet" href="/src/style.css" />
-  </head>
-  <body class="bg-slate-950 text-slate-100 antialiased">
-    <header class="border-b border-slate-800 bg-slate-900">
-      <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        <a href="/" class="text-xl font-bold tracking-wide text-amber-400">SCAPERS</a>
-        <nav aria-label="Navegación principal" class="flex flex-wrap gap-6 text-sm">
-          <a href="/" class="hover:text-amber-400">Inicio</a>
-          <a href="/catalogo/camisetas-firmadas.html" class="hover:text-amber-400">Camisetas firmadas</a>
-          <a href="/catalogo/discos-autografiados.html" class="text-amber-400">Discos autografiados</a>
-          <a href="/blog/como-autenticar-firmas.html" class="hover:text-amber-400">Blog</a>
-          <a href="/contacto.html" class="hover:text-amber-400">Contacto</a>
-        </nav>
-      </div>
-    </header>
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discos Autografiados y Vinilos Firmados | SCAPERS</title>
+  <meta
+    name="description"
+    content="Catálogo de discos autografiados, CDs y vinilos firmados por Bad Bunny, Aitana, Taylor Swift y Drake. Piezas de colección con enlace directo a mercados de compra."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://scapers.vercel.app/catalogo/discos-autografiados.html" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-amber-400 selection:text-slate-950">
 
-    <main class="mx-auto max-w-6xl px-4 py-12">
-      <section class="space-y-4">
-        <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
-          Discos autografiados
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <a href="../index.html" class="flex items-center gap-2 text-xl font-black tracking-wider text-white">
+        <span class="inline-block h-3 w-3 rounded-full bg-amber-400"></span>
+        SCAPERS
+      </a>
+
+      <!-- Navegación escritorio -->
+      <nav aria-label="Navegación principal" class="hidden items-center gap-7 text-sm font-medium text-slate-300 md:flex">
+        <a href="../index.html" class="transition hover:text-amber-400">Inicio</a>
+        <a href="camisetas-firmadas.html" class="transition hover:text-amber-400">Camisetas Firmadas</a>
+        <a href="discos-autografiados.html" class="font-semibold text-amber-400" aria-current="page">Discos Autografiados</a>
+        <a href="../blog/index.html" class="transition hover:text-amber-400">Guías &amp; Blog</a>
+      </nav>
+
+      <!-- Botón móvil -->
+      <button
+        id="menu-btn"
+        type="button"
+        aria-label="Abrir menú de navegación"
+        aria-expanded="false"
+        class="inline-flex items-center justify-center rounded-lg border border-slate-800 p-2 text-slate-300 transition hover:border-amber-400 hover:text-amber-400 md:hidden"
+      >
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menú desplegable móvil -->
+    <div id="mobile-menu" class="hidden border-t border-slate-800 bg-slate-950 px-4 py-4 md:hidden">
+      <nav class="flex flex-col gap-3 text-sm font-medium text-slate-300">
+        <a href="../index.html" class="rounded-lg px-3 py-2 transition hover:bg-slate-900 hover:text-amber-400">Inicio</a>
+        <a href="camisetas-firmadas.html" class="rounded-lg px-3 py-2 transition hover:bg-slate-900 hover:text-amber-400">Camisetas Firmadas</a>
+        <a href="discos-autografiados.html" class="rounded-lg bg-slate-900 px-3 py-2 font-semibold text-amber-400">Discos Autografiados</a>
+        <a href="../blog/index.html" class="rounded-lg px-3 py-2 transition hover:bg-slate-900 hover:text-amber-400">Guías &amp; Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO DEL CATÁLOGO -->
+  <section class="relative overflow-hidden border-b border-slate-800/80 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-950 py-14 sm:py-20">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <!-- Migas de pan -->
+      <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 text-xs text-slate-400">
+        <a href="../index.html" class="transition hover:text-amber-400">Inicio</a>
+        <span>/</span>
+        <span class="text-slate-200">Discos Autografiados</span>
+      </nav>
+
+      <div class="max-w-3xl">
+        <span class="inline-flex items-center rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-amber-300">
+          Catálogo Musical · CDs &amp; Vinilos Firmados
+        </span>
+        <h1 class="mt-4 text-3xl font-black tracking-tight text-white sm:text-5xl">
+          Discos Autografiados y Ediciones de Colección
         </h1>
-        <p class="max-w-2xl text-slate-300">
-          Selección de vinilos y álbumes firmados con criterios de conservación y trazabilidad.
+        <p class="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
+          Explora una selección curada por artistas de los referentes más influyentes de la música actual. Conoce su trayectoria y accede directamente a sus CDs, vinilos y ediciones firmadas en mercados verificados.
         </p>
-      </section>
-    </main>
-
-    <footer class="mt-16 border-t border-slate-800 bg-slate-900">
-      <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-6 text-sm text-slate-400">
-        <p>SCAPERS · Grupo 06 · SEO Fase 2</p>
-        <nav aria-label="Enlaces legales" class="flex flex-wrap gap-4">
-          <a href="/legal/aviso-legal.html" class="hover:text-slate-200">Aviso legal</a>
-          <a href="/legal/politica-privacidad.html" class="hover:text-slate-200">Política de privacidad</a>
-          <a href="/legal/politica-cookies.html" class="hover:text-slate-200">Política de cookies</a>
-        </nav>
       </div>
-    </footer>
 
-    <script type="module" src="/src/main.js"></script>
-  </body>
+      <!-- Índice rápido de artistas -->
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#bad-bunny" class="rounded-full border border-slate-700 bg-slate-900/80 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-amber-400 hover:text-amber-400">
+          Bad Bunny (4)
+        </a>
+        <a href="#aitana" class="rounded-full border border-slate-700 bg-slate-900/80 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-amber-400 hover:text-amber-400">
+          Aitana (4)
+        </a>
+        <a href="#taylor-swift" class="rounded-full border border-slate-700 bg-slate-900/80 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-amber-400 hover:text-amber-400">
+          Taylor Swift (4)
+        </a>
+        <a href="#drake" class="rounded-full border border-slate-700 bg-slate-900/80 px-4 py-2 text-xs font-semibold text-slate-200 transition hover:border-amber-400 hover:text-amber-400">
+          Drake (4)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="mx-auto max-w-7xl space-y-24 px-4 py-16 sm:px-6 lg:px-8">
+
+    <!-- ==================== ARTISTA 1: BAD BUNNY ==================== -->
+    <section id="bad-bunny" aria-labelledby="heading-bad-bunny" class="scroll-mt-24">
+      <!-- Bloque Biografía -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Urbano Latino · Puerto Rico</span>
+            <h2 id="heading-bad-bunny" class="mt-1 text-2xl font-extrabold text-white sm:text-3xl">
+              Bad Bunny
+            </h2>
+          </div>
+          <span class="rounded-full border border-slate-700 bg-slate-950 px-3.5 py-1 text-xs font-semibold text-slate-300">
+            4 ediciones disponibles
+          </span>
+        </div>
+        <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+          Benito Antonio Martínez Ocasio, conocido mundialmente como <strong>Bad Bunny</strong>, transformó para siempre la música urbana en español desde su irrupción en Puerto Rico. Con álbumes generacionales como <em>X 100PRE</em>, <em>YHLQMDLG</em> o <em>DeBÍ TiRAR MáS FOToS</em>, ha fusionado trap, reguetón y sonidos caribeños hasta encabezar las listas globales. Sus ediciones físicas y piezas firmadas son altamente codiciadas por representar el auge histórico de la música latina.
+        </p>
+      </div>
+
+      <!-- Grid 4 discos Bad Bunny -->
+      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Disco 1 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/bad-bunny-disco-1.jpg"
+              alt="Edición física Box Set recopilatorio Bad Bunny"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Edición Especial</span>
+              <h3 class="mt-1 text-base font-bold text-white">Bad Bunny — Box Set Recopilatorio</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Edición física negra con emblema en relieve y tracklist completo grabado en portada.
+              </p>
+            </div>
+            <a
+              href="https://www.ebay.es/itm/407379854515"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en eBay →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 2 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/bad-bunny-disco-2.jpg"
+              alt="Álbum DeBÍ TiRAR MáS FOToS Bad Bunny"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Edición de Colección</span>
+              <h3 class="mt-1 text-base font-bold text-white">Bad Bunny — DeBÍ TiRAR MáS FOToS</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Edición física de uno de sus trabajos más personales e íntimos dedicados a Puerto Rico.
+              </p>
+            </div>
+            <a
+              href="https://www.ebay.es/itm/398124617551"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en eBay →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 3 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/bad-bunny-disco-3.jpg"
+              alt="Álbum X 100PRE Bad Bunny"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Álbum Debut</span>
+              <h3 class="mt-1 text-base font-bold text-white">Bad Bunny — X 100PRE</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Su primer álbum de estudio de 2018, pieza imprescindible en cualquier colección urbana.
+              </p>
+            </div>
+            <a
+              href="https://www.ebay.es/itm/920066096491"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en eBay →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 4 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/bad-bunny-disco-4.jpg"
+              alt="Álbum YHLQMDLG Bad Bunny"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Clásico Urbano</span>
+              <h3 class="mt-1 text-base font-bold text-white">Bad Bunny — YHLQMDLG</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Edición física con la icónica portada del camión de su multipremiado álbum de 2020.
+              </p>
+            </div>
+            <a
+              href="https://www.ebay.es/itm/147179335679"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en eBay →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== ARTISTA 2: AITANA ==================== -->
+    <section id="aitana" aria-labelledby="heading-aitana" class="scroll-mt-24">
+      <!-- Bloque Biografía -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Pop Español · España</span>
+            <h2 id="heading-aitana" class="mt-1 text-2xl font-extrabold text-white sm:text-3xl">
+              Aitana
+            </h2>
+          </div>
+          <span class="rounded-full border border-slate-700 bg-slate-950 px-3.5 py-1 text-xs font-semibold text-slate-300">
+            4 ediciones firmadas
+          </span>
+        </div>
+        <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+          <strong>Aitana Ocaña</strong> se ha consolidado como la gran referente del pop contemporáneo en España desde su debut tras <em>Operación Triunfo</em>. A través de etapas muy diferenciadas que van desde <em>Spoiler</em> y <em>11 Razones</em> hasta el giro electrónico de <em>alpha</em> y <em>Cuarto Azul</em>, ha llenado grandes recintos y acumulado millones de oyentes. Sus CDs y libros-disco firmados en preventa se han convertido en artículos muy buscados por coleccionistas nacionales.
+        </p>
+      </div>
+
+      <!-- Grid 4 discos Aitana -->
+      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Disco 1 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/aitana-disco-1.jpg"
+              alt="CD Aitana Cuarto Azul firmado"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">CD Autografiado</span>
+              <h3 class="mt-1 text-base font-bold text-white">Aitana — Cuarto Azul (Firmado)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Ejemplar en formato CD con autógrafo original en rotulador oscuro sobre la portada.
+              </p>
+            </div>
+            <a
+              href="https://es.wallapop.com/item/cd-aitana-cuarto-azul-firmado-1314827689"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Wallapop →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 2 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/aitana-disco-2.jpg"
+              alt="CD Spoiler de Aitana firmado"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Álbum Debut Firmado</span>
+              <h3 class="mt-1 text-base font-bold text-white">Aitana — Spoiler (Firmado)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Su primer álbum de estudio de 2019 firmado a mano en la esquina superior izquierda.
+              </p>
+            </div>
+            <a
+              href="https://es.wallapop.com/item/disco-spoiler-de-aitana-firmado-1330196826"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Wallapop →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 3 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/aitana-disco-3.jpg"
+              alt="Libro CD alpha Aitana firmado"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Libro + CD Firmado</span>
+              <h3 class="mt-1 text-base font-bold text-white">Aitana — alpha Libro-CD (Firmado)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Edición especial fucsia libro-disco de la era <em>alpha</em> autografiada con dedicatoria gráfica.
+              </p>
+            </div>
+            <a
+              href="https://es.wallapop.com/item/libro---cd-alpha-aitana-firmado-1177922490"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Wallapop →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 4 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/aitana-disco-4.jpg"
+              alt="CD Aitana edición firmada en tinta plateada"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Edición Especial</span>
+              <h3 class="mt-1 text-base font-bold text-white">Aitana — Edición CD (Firma Plateada)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Libreto oficial firmado por Aitana en tinta clara sobre fotografía de primer plano.
+              </p>
+            </div>
+            <a
+              href="https://es.wallapop.com/item/cd-aitana-firmado-1321273845"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Wallapop →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== ARTISTA 3: TAYLOR SWIFT ==================== -->
+    <section id="taylor-swift" aria-labelledby="heading-taylor-swift" class="scroll-mt-24">
+      <!-- Bloque Biografía -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Pop &amp; Folk Alternativo · EE. UU.</span>
+            <h2 id="heading-taylor-swift" class="mt-1 text-2xl font-extrabold text-white sm:text-3xl">
+              Taylor Swift
+            </h2>
+          </div>
+          <span class="rounded-full border border-slate-700 bg-slate-950 px-3.5 py-1 text-xs font-semibold text-slate-300">
+            4 ediciones firmadas
+          </span>
+        </div>
+        <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+          <strong>Taylor Swift</strong> es una de las compositoras y artistas más influyentes de la historia de la música moderna. Capaz de reinventarse en cada era —desde sus raíces country hasta el indie-folk de <em>folklore</em>, la introspección de <em>The Tortured Poets Department</em> o el glamour teatral de <em>The Life of a Showgirl</em>—, ha revitalizado el formato físico. Sus CDs con inserto firmado a mano suelen agotarse en cuestión de minutos tras cada lanzamiento.
+        </p>
+      </div>
+
+      <!-- Grid 4 discos Taylor Swift -->
+      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Disco 1 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/taylor-swift-disco-1.jpg"
+              alt="CD folklore Taylor Swift firmado"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Álbum del Año Grammy</span>
+              <h3 class="mt-1 text-base font-bold text-white">Taylor Swift — folklore (Firmado)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                CD oficial de 2020 con firma original de Taylor Swift en rotulador negro sobre el libreto.
+              </p>
+            </div>
+            <a
+              href="https://es.wallapop.com/item/cd-folklore-taylor-swift-1328820425"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Wallapop →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 2 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/taylor-swift-disco-2.jpg"
+              alt="CD The Life of a Showgirl Taylor Swift firmado"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Edición Limitada</span>
+              <h3 class="mt-1 text-base font-bold text-white">Taylor Swift — The Life of a Showgirl (Ed. 1)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Inserto fotográfico firmado a mano con su característico trazo con corazón.
+              </p>
+            </div>
+            <a
+              href="https://es.wallapop.com/item/taylor-swift-the-life-of-a-showgirl-cd-firmado-1323787338"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Wallapop →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 3 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/taylor-swift-disco-3.jpg"
+              alt="CD The Life of a Showgirl portada alternativa firmado"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Portada Alternativa</span>
+              <h3 class="mt-1 text-base font-bold text-white">Taylor Swift — The Life of a Showgirl (Ed. 2)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Variante fotográfica en butacas de teatro con autógrafo completo y corazón en tinta negra.
+              </p>
+            </div>
+            <a
+              href="https://es.wallapop.com/item/cd-taylor-swift-the-life-of-a-showgirl-firmado-1325387495"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Wallapop →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 4 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/taylor-swift-disco-4.jpg"
+              alt="CD The Tortured Poets Department Taylor Swift firmado"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">The Manuscript</span>
+              <h3 class="mt-1 text-base font-bold text-white">Taylor Swift — The Tortured Poets Dept.</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                CD oficial <em>TTPD</em> con fotografía interior firmada a mano por Taylor Swift.
+              </p>
+            </div>
+            <a
+              href="https://es.wallapop.com/item/cd-taylor-swift-the-tortured-poets-firmado-1327653018"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Wallapop →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== ARTISTA 4: DRAKE ==================== -->
+    <section id="drake" aria-labelledby="heading-drake" class="scroll-mt-24">
+      <!-- Bloque Biografía -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Hip-Hop &amp; R&amp;B · Canadá</span>
+            <h2 id="heading-drake" class="mt-1 text-2xl font-extrabold text-white sm:text-3xl">
+              Drake
+            </h2>
+          </div>
+          <span class="rounded-full border border-slate-700 bg-slate-950 px-3.5 py-1 text-xs font-semibold text-slate-300">
+            4 ediciones de colección
+          </span>
+        </div>
+        <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+          Aubrey <strong>Drake</strong> Graham redefinió el sonido del hip-hop y el R&amp;B moderno desde Toronto a partir de su debut con <em>Thank Me Later</em> y su etapa junto a Young Money. Con discos superventas como <em>If You're Reading This It's Too Late</em> y <em>Scorpion</em>, ha batido récords históricos en las listas internacionales. Las piezas firmadas de su discografía —especialmente aquellas con certificación PSA/DNA o JSA— son referencias muy cotizadas en el coleccionismo musical.
+        </p>
+      </div>
+
+      <!-- Grid 4 discos Drake -->
+      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Disco 1 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/drake-disco-1.jpg"
+              alt="Vinilo Scorpion Drake"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Doble Álbum</span>
+              <h3 class="mt-1 text-base font-bold text-white">Drake — Scorpion (Edición Vinilo)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Portada monocromática de su quinto álbum de estudio de 2018 con hits globales.
+              </p>
+            </div>
+            <a
+              href="https://www.amazon.es/Scorpion-Vinilo-Drake/dp/B07HGBDS32"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en Amazon →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 2 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/drake-disco-2.jpg"
+              alt="Vinilo enmarcado If You're Reading This It's Too Late Drake PSA"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Certificado PSA · Enmarcado</span>
+              <h3 class="mt-1 text-base font-bold text-white">Drake — If You're Reading This It's Too Late</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Vinilo enmarcado de exposición firmado en plata con sello de autenticidad PSA.
+              </p>
+            </div>
+            <a
+              href="https://www.ebay.com/itm/235539074303"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en eBay →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 3 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/drake-disco-3.jpg"
+              alt="Disco Young Money Rise of an Empire firmado por Drake PSA DNA"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Certificado PSA/DNA</span>
+              <h3 class="mt-1 text-base font-bold text-white">Young Money — Rise of an Empire (Firmado)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                Edición autografiada por Drake en rotulador plateado con etiqueta verificada PSA/DNA.
+              </p>
+            </div>
+            <a
+              href="https://www.ebay.com/itm/389854420050"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en eBay →
+            </a>
+          </div>
+        </article>
+
+        <!-- Disco 4 -->
+        <article class="group flex flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 transition duration-300 hover:-translate-y-1 hover:border-amber-400/60">
+          <div class="aspect-square w-full overflow-hidden bg-slate-950">
+            <img
+              src="/img/drake-disco-4.jpg"
+              alt="CD enmarcado Thank Me Later Drake certificado JSA"
+              loading="lazy"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+          </div>
+          <div class="flex flex-1 flex-col justify-between p-5">
+            <div>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-400">Certificado JSA · Enmarcado</span>
+              <h3 class="mt-1 text-base font-bold text-white">Drake — Thank Me Later (Álbum Debut)</h3>
+              <p class="mt-2 text-xs leading-relaxed text-slate-400">
+                CD y libreto de su álbum debut de 2010 enmarcado con firma verificada por JSA.
+              </p>
+            </div>
+            <a
+              href="https://www.ebay.com/itm/206749308627"
+              target="_blank"
+              rel="nofollow noopener noreferrer"
+              class="mt-5 inline-flex w-full items-center justify-center rounded-xl bg-amber-400 px-4 py-2.5 text-xs font-bold text-slate-950 transition hover:bg-amber-300"
+            >
+              Ver en eBay →
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-slate-800 bg-slate-950 py-12 text-sm text-slate-400">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 sm:flex-row sm:px-6 lg:px-8">
+      <div>
+        <a href="../index.html" class="text-lg font-black tracking-wider text-white">SCAPERS</a>
+        <p class="mt-1 text-xs text-slate-500">
+          Memorabilia deportiva y música autografiada seleccionada para coleccionistas.
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-6 text-xs font-medium">
+        <a href="../index.html" class="transition hover:text-amber-400">Inicio</a>
+        <a href="camisetas-firmadas.html" class="transition hover:text-amber-400">Camisetas Firmadas</a>
+        <a href="discos-autografiados.html" class="text-amber-400">Discos Autografiados</a>
+        <a href="../blog/index.html" class="transition hover:text-amber-400">Guías &amp; Blog</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script menú móvil -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+  </script>
+</body>
 </html>
