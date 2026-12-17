@@ -6,9 +6,15 @@ Sitio web de memorabilia y música autografiada (`scapers-fase2`) desarrollado p
 * **Web desplegada:** https://seo-fase-2-gurpo6.vercel.app
 * **Repositorio:** https://github.com/pauulamartzz/scapers-seo
 
+## Equipo (Grupo 06)
+* Paula Martínez
+* David Hita
+* Mateo Goday
+* Ariana Castaño
+
 ## Páginas actuales
+* **Inicio:** `index.html`
 * **Catálogo:** `catalogo/camisetas-firmadas.html` y `catalogo/discos-autografiados.html`
 * **Blog:** `blog/como-autenticar-firmas.html`
-* **Legal:** `legal/aviso-legal.html`, `legal/politica-cookies.html` y `legal/politica-privacidad.html`
-* **Inicio:** `index.html`
 * **Contacto:** `contacto.html`
+* **Legal:** `legal/aviso-legal.html`, `legal/politica-cookies.html` y `legal/politica-privacidad.html`
