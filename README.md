@@ -22,3 +22,6 @@ Sitio web de memorabilia y música autografiada (`scapers-fase2`) desarrollado p
 ## Indexación y SEO técnico
 * **Sitemap XML:** `public/sitemap.xml` (8 URLs válidas)
 * **Robots:** `public/robots.txt` enlazando al sitemap de producción
+
+## Despliegue
+* **Hosting:** Vercel (`https://seo-fase-2-gurpo6.vercel.app`) sincronizado con la rama `main` de GitHub.
