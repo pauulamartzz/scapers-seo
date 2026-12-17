@@ -10,3 +10,5 @@ Sitio web de memorabilia y música autografiada (`scapers-fase2`) desarrollado p
 * **Catálogo:** `catalogo/camisetas-firmadas.html` y `catalogo/discos-autografiados.html`
 * **Blog:** `blog/como-autenticar-firmas.html`
 * **Legal:** `legal/aviso-legal.html`, `legal/politica-cookies.html` y `legal/politica-privacidad.html`
+* **Inicio:** `index.html`
+* **Contacto:** `contacto.html`
