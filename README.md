@@ -18,3 +18,7 @@ Sitio web de memorabilia y música autografiada (`scapers-fase2`) desarrollado p
 * **Blog:** `blog/como-autenticar-firmas.html`
 * **Contacto:** `contacto.html`
 * **Legal:** `legal/aviso-legal.html`, `legal/politica-cookies.html` y `legal/politica-privacidad.html`
+
+## Indexación y SEO técnico
+* **Sitemap XML:** `public/sitemap.xml` (8 URLs válidas)
+* **Robots:** `public/robots.txt` enlazando al sitemap de producción
